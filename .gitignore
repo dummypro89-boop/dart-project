@@ -5,6 +5,10 @@
 data/raw/
 data/normalized/
 data/snapshots/
+docs/.bkit-memory.json
+docs/.pdca-status.json
+docs/.pdca-snapshots/
+src/*.egg-info/
 __pycache__/
 *.pyc
 *:Zone.Identifier
