@@ -1,0 +1,20 @@
+hard_exclusions:
+  - code: audit_disclaimer
+    keywords: ["의견거절", "부적정", "의견한정"]
+    reason: "감사 신뢰성 훼손"
+  - code: going_concern
+    keywords: ["계속기업 불확실성"]
+    reason: "계속기업 존속 우려"
+  - code: delisting_risk
+    keywords: ["관리종목", "상장폐지"]
+    reason: "상장 유지 리스크"
+  - code: severe_dilution
+    keywords: ["대규모 유상증자", "대규모 전환청구권 행사"]
+    reason: "희석 부담 과다"
+  - code: fraud
+    keywords: ["횡령", "배임"]
+    reason: "지배구조 및 신뢰 훼손"
+
+override_policy:
+  allow_manual_review: true
+  manual_review_label: "Excluded-Needs-Review"

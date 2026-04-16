@@ -1,0 +1,19 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-02-24T21:49:55.647Z",
+  "activeFeatures": [],
+  "primaryFeature": null,
+  "features": {},
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Starter",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-01T03:30:51.744Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-01T03:30:51.744Z"
+  },
+  "_snapshotTimestamp": "2026-04-01T07:36:45.573Z",
+  "_reason": "pre-compress"
+}

@@ -1,0 +1,27 @@
+upside:
+  catalyst_score: 25
+  durability_score: 20
+  earnings_linkage_score: 20
+  financial_quality_score: 15
+  shareholder_return_score: 10
+  market_fit_score: 10
+
+downside:
+  earnings_deterioration_risk: 20
+  dilution_risk: 20
+  audit_and_accounting_risk: 25
+  leverage_and_liquidity_risk: 20
+  governance_and_event_risk: 15
+
+thresholds:
+  positive_candidate: 35
+  positive_watch: 15
+  neutral_watch_min: -14
+  neutral_watch_max: 14
+  negative_watch: -15
+  negative_candidate: -35
+
+confidence_requirements:
+  high: 4
+  medium: 2
+  low: 1

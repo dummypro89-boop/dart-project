@@ -1,0 +1,52 @@
+periodic_report_backfill:
+  enabled: true
+  lookback_years: 5
+  chunk_days: 45
+  process_order: newest_first
+
+  target_report_keywords:
+    - 사업보고서
+    - 반기보고서
+    - 분기보고서
+
+  include_amended_reports: true
+  amended_prefix_keywords:
+    - "[기재정정]"
+
+  raw_archive:
+    keep_document_zip: true
+    keep_xbrl_zip: true
+    document_dir: data/raw/periodic_reports
+    index_dir: data/raw/backfill/periodic_index
+
+  normalized_store:
+    keep_json_mirrors: true
+    index_path: data/normalized/periodic_report_index.json
+    document_archive_path: data/normalized/periodic_report_documents.json
+    snapshot_path: data/normalized/periodic_financial_snapshots.json
+    state_path: data/normalized/backfill_state.json
+    sqlite_path: data/normalized/dart_archive.sqlite3
+
+  logical_report_key:
+    fields:
+      - corp_code
+      - report_family
+      - fiscal_year
+      - fiscal_month
+      - statement_scope
+
+  retry_policy:
+    max_retries_per_window: 3
+    retry_backoff_seconds: 5
+
+  quality_rules:
+    deduplicate_by_receipt_no: true
+    mark_latest_for_period: true
+    keep_previous_versions: true
+    persist_failed_extracts: true
+
+  initial_scope:
+    fetch_index_first: true
+    fetch_document_after_index: true
+    fetch_xbrl_after_document: true
+    normalize_after_raw_archive: true

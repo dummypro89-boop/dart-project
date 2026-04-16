@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-04-15T06:00:00.000Z",
+  "activeFeatures": [
+    "dart-stock-discovery"
+  ],
+  "primaryFeature": "dart-stock-discovery",
+  "features": {
+    "dart-stock-discovery": {
+      "phase": "do",
+      "matchRate": null,
+      "iterationCount": 0,
+      "createdAt": "2026-04-13T10:28:12.242Z",
+      "updatedAt": "2026-04-15T06:00:00.000Z",
+      "planDoc": "docs/01-plan/features/dart-stock-discovery.plan.md",
+      "designDoc": "docs/02-design/features/dart-stock-discovery.design.md"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Starter",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-01T03:30:51.744Z",
+    "onboardingCompleted": true,
+    "lastActivity": "2026-04-15T06:00:00.000Z"
+  },
+  "history": []
+}

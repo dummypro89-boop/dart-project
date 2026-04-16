@@ -1,0 +1,64 @@
+positive_disclosures:
+  - code: supply_contract
+    title_keywords: ["단일판매", "공급계약", "수주"]
+    default_weight: 18
+  - code: facility_investment
+    title_keywords: ["시설투자", "증설", "설비투자"]
+    default_weight: 12
+  - code: shareholder_return
+    title_keywords: ["자기주식취득", "자기주식처분", "소각", "배당"]
+    default_weight: 10
+  - code: business_expansion
+    title_keywords: ["신규사업", "사업확장", "합작", "영업양수", "타법인주식및출자증권취득결정"]
+    default_weight: 10
+
+negative_disclosures:
+  - code: audit_issue
+    title_keywords: ["의견거절", "의견한정", "부적정", "계속기업 불확실성"]
+    default_weight: 25
+  - code: dilution
+    title_keywords: ["유상증자", "전환사채", "신주인수권부사채", "전환청구권", "교환사채", "감자"]
+    default_weight: 20
+  - code: governance_issue
+    title_keywords: ["횡령", "배임", "소송", "가처분"]
+    default_weight: 20
+  - code: leverage_stress
+    title_keywords: ["채무보증", "담보제공", "차입", "기한이익상실", "회생절차", "부도"]
+    default_weight: 18
+  - code: market_status_risk
+    title_keywords: ["상장폐지", "관리종목", "거래정지", "실질심사"]
+    default_weight: 25
+
+detail_fetch_disclosures:
+  - code: audit_review
+    title_keywords: ["감사보고서", "연결감사보고서", "검토보고서"]
+  - code: periodic_report
+    title_keywords: ["사업보고서", "반기보고서", "분기보고서"]
+  - code: capital_event
+    title_keywords: ["유상증자", "전환사채", "신주인수권부사채", "교환사채", "감자", "무상증자"]
+  - code: governance_change
+    title_keywords: ["최대주주변경", "주식담보제공계약", "주주총회소집결의", "임시주주총회"]
+  - code: market_status_review
+    title_keywords: ["기타시장안내", "거래정지", "상장폐지", "실질심사"]
+
+financial_extract_disclosures:
+  - code: periodic_report
+    title_keywords: ["사업보고서", "반기보고서", "분기보고서"]
+
+low_priority_disclosures:
+  - code: low_priority_notice
+    title_keywords:
+      [
+        "조회공시요구",
+        "조회공시요구(현저한시황변동)에대한답변",
+        "기업설명회(IR)개최",
+        "기업설명회(IR)개최(안내공시)",
+        "주주명부폐쇄기간또는기준일설정",
+        "증권발행실적보고서",
+        "투자설명서",
+        "효력발생안내",
+        "일괄신고추가서류",
+      ]
+
+audit_priority:
+  hard_fail_keywords: ["의견거절", "부적정", "의견한정", "계속기업 불확실성", "관리종목", "상장폐지"]

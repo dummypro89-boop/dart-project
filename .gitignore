@@ -1,0 +1,10 @@
+# bkit-codex
+.bkit-codex/
+.venv/
+.env
+data/raw/
+data/normalized/
+data/snapshots/
+__pycache__/
+*.pyc
+*:Zone.Identifier

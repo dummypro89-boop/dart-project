@@ -1,0 +1,27 @@
+daily_report:
+  sections:
+    - today_new_candidates
+    - newly_negative_candidates
+    - tracked_updates
+    - excluded_companies
+  default_sort: net_score_desc
+  max_items_per_section: 20
+
+candidate_card:
+  required_fields:
+    - company_name
+    - stock_code
+    - label
+    - net_score
+    - upside_score
+    - downside_score
+    - confidence
+    - one_line_summary
+    - why
+    - risk
+    - key_disclosures
+    - key_financial_changes
+
+formats:
+  - markdown
+  - json

@@ -1,0 +1,29 @@
+active_profile: balanced-quality
+
+profiles:
+  balanced-quality:
+    preferred_traits:
+      - cashflow_improving
+      - margin_recovery
+      - order_backlog_visibility
+      - shareholder_return
+    penalty_traits:
+      - aggressive_dilution
+      - accounting_uncertainty
+      - short_term_funding_stress
+  turnaround:
+    preferred_traits:
+      - earnings_turnaround
+      - restructuring_progress
+      - debt_normalization
+    penalty_traits:
+      - one_off_profit
+      - weak_operating_cashflow
+  defensive-cashflow:
+    preferred_traits:
+      - stable_main_business
+      - positive_operating_cashflow
+      - low_short_term_borrowings
+    penalty_traits:
+      - cyclical_drop
+      - capex_without_visibility
